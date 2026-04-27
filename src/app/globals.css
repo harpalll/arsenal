@@ -33,3 +33,29 @@ body {
   color: var(--text-primary);
   font-family: var(--font-display), sans-serif;
 }
+
+::selection {
+  background: var(--visor-cyan);
+  color: var(--space-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--space-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--panel-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--visor-cyan);
+}
