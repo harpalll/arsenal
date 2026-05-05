@@ -13,52 +13,70 @@ export function CrewmateSVG({
 }) {
   return (
     <svg
-      viewBox="0 0 200 220"
+      viewBox="0 0 220 240"
       width={size}
-      height={size * 1.1}
+      height={size * 1.09}
       className={className}
       xmlns="http://www.w3.org/2000/svg"
     >
       {/* Shadow */}
-      <ellipse cx="105" cy="210" rx="50" ry="8" fill="black" opacity="0.15" />
+      <ellipse cx="115" cy="232" rx="55" ry="8" fill="black" opacity="0.12" />
 
       {/* Backpack */}
       <rect
-        x="28"
-        y="90"
-        width="32"
-        height="70"
-        rx="16"
+        x="25"
+        y="85"
+        width="35"
+        height="75"
+        rx="17"
         fill={color}
       />
 
-      {/* Body - chunky and round */}
+      {/* Body - wide and round like actual Among Us */}
       <path
-        d="M55 45 C55 20, 155 20, 155 45 L155 150 C155 175, 145 185, 140 190 L140 200 C140 208, 130 208, 130 200 L130 192 L80 192 L80 200 C80 208, 70 208, 70 200 L70 190 C65 185, 55 175, 55 150 Z"
+        d="M60 50 C60 20, 170 20, 170 50 L170 145 C170 168, 160 175, 155 180 L155 180 L155 180 L155 180 Z"
+        fill={color}
+      />
+      {/* Left leg - thick and visible */}
+      <path
+        d="M70 165 L70 215 C70 225, 100 225, 100 215 L100 165 C90 172, 80 172, 70 165 Z"
+        fill={color}
+      />
+      {/* Right leg - thick and visible */}
+      <path
+        d="M120 165 L120 215 C120 225, 150 225, 150 215 L150 165 C140 172, 130 172, 120 165 Z"
+        fill={color}
+      />
+      {/* Gap between legs */}
+      <rect x="100" y="165" width="20" height="40" fill="transparent" />
+
+      {/* Body lower portion connecting to legs */}
+      <path
+        d="M60 50 C60 20, 170 20, 170 50 L170 155 C170 172, 155 180, 150 180 L150 165 L120 165 L120 180 L100 180 L100 165 L70 165 L70 180 C65 180, 60 172, 60 155 Z"
         fill={color}
       />
 
       {/* Visor - large and prominent */}
       <ellipse
-        cx="125"
-        cy="80"
-        rx="35"
-        ry="30"
+        cx="135"
+        cy="78"
+        rx="40"
+        ry="33"
         fill={visorColor}
         opacity="0.85"
       />
-      {/* Visor inner shadow */}
+      {/* Visor depth */}
       <ellipse
-        cx="125"
-        cy="85"
-        rx="28"
-        ry="22"
+        cx="135"
+        cy="82"
+        rx="32"
+        ry="25"
         fill={visorColor}
-        opacity="0.3"
+        opacity="0.25"
       />
       {/* Visor shine */}
-      <ellipse cx="135" cy="70" rx="10" ry="8" fill="white" opacity="0.35" />
-      <ellipse cx="140" cy="68" rx="4" ry="3" fill="white" opacity="0.5" />
+      <ellipse cx="148" cy="67" rx="12" ry="9" fill="white" opacity="0.3" />
+      <ellipse cx="153" cy="64" rx="5" ry="3.5" fill="white" opacity="0.5" />
     </svg>
   );
 }
