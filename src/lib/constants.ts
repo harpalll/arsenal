@@ -104,7 +104,7 @@ export const EXPERIENCE: Experience[] = [
     period: "Mar 2026 — Current",
     description:
       "Working as a full-stack product engineer, shipping features across UI, APIs, and integrations in a fast-moving startup environment.",
-    color: "#C51111",
+    color: "#E84545",
   },
   {
     role: "React Engineer Intern",
@@ -113,7 +113,7 @@ export const EXPERIENCE: Experience[] = [
     period: "Dec 2025 — Jan 2026",
     description:
       "Shipped React features in production, coordinating with backend team on API contracts.",
-    color: "#47FFFC",
+    color: "#6EE7E7",
   },
   {
     role: "Software Development Intern",
@@ -122,7 +122,7 @@ export const EXPERIENCE: Experience[] = [
     period: "Dec 2023 — Mar 2024",
     description:
       "Developed backend modules using Laravel and integrated REST APIs with frontend systems.",
-    color: "#F7E659",
+    color: "#F0D264",
   },
 ];
 

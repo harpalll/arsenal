@@ -27,8 +27,8 @@ export function EmergencyButton({
         bg-impostor-red text-text-primary
         px-8 py-4 rounded-full
         border-[3px] border-impostor-red/60
-        shadow-[0_0_20px_rgba(197,17,17,0.3)]
-        hover:shadow-[0_0_30px_rgba(197,17,17,0.5)]
+        shadow-[0_0_20px_rgba(232,69,69,0.25)]
+        hover:shadow-[0_0_30px_rgba(232,69,69,0.4)]
         cursor-pointer
         ${className}
       `}

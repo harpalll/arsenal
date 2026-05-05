@@ -93,7 +93,7 @@ export function Hero() {
               animate={{ y: [0, -12, 0] }}
               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
             >
-              <CrewmateSVG size={160} />
+              <CrewmateSVG size={200} />
             </motion.div>
           </motion.div>
         </div>

@@ -18,7 +18,7 @@ export default function NotFound() {
           animate={{ rotate: [0, -15, 15, -10, 0] }}
           transition={{ duration: 0.5, delay: 0.3 }}
         >
-          <CrewmateSVG size={120} color="#C51111" />
+          <CrewmateSVG size={140} color="#E84545" />
         </motion.div>
       </motion.div>
 

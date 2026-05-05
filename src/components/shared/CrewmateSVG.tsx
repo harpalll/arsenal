@@ -1,8 +1,8 @@
 "use client";
 
 export function CrewmateSVG({
-  color = "#3D474E",
-  visorColor = "#47FFFC",
+  color = "#2C3038",
+  visorColor = "#6EE7E7",
   className = "",
   size = 120,
 }: {
@@ -13,41 +13,52 @@ export function CrewmateSVG({
 }) {
   return (
     <svg
-      viewBox="0 0 200 300"
+      viewBox="0 0 200 220"
       width={size}
-      height={size * 1.5}
+      height={size * 1.1}
       className={className}
       xmlns="http://www.w3.org/2000/svg"
     >
-      {/* Body */}
-      <path
-        d="M60 80 C60 40, 140 40, 140 80 L140 200 C140 240, 120 250, 120 260 L120 280 C120 290, 110 290, 110 280 L110 260 L90 260 L90 280 C90 290, 80 290, 80 280 L80 260 C80 250, 60 240, 60 200 Z"
-        fill={color}
-        stroke={color}
-        strokeWidth="2"
-      />
+      {/* Shadow */}
+      <ellipse cx="105" cy="210" rx="50" ry="8" fill="black" opacity="0.15" />
+
       {/* Backpack */}
       <rect
-        x="35"
-        y="110"
-        width="30"
-        height="80"
-        rx="14"
+        x="28"
+        y="90"
+        width="32"
+        height="70"
+        rx="16"
         fill={color}
-        stroke={color}
-        strokeWidth="2"
       />
-      {/* Visor */}
+
+      {/* Body - chunky and round */}
+      <path
+        d="M55 45 C55 20, 155 20, 155 45 L155 150 C155 175, 145 185, 140 190 L140 200 C140 208, 130 208, 130 200 L130 192 L80 192 L80 200 C80 208, 70 208, 70 200 L70 190 C65 185, 55 175, 55 150 Z"
+        fill={color}
+      />
+
+      {/* Visor - large and prominent */}
       <ellipse
-        cx="120"
-        cy="100"
-        rx="30"
-        ry="25"
+        cx="125"
+        cy="80"
+        rx="35"
+        ry="30"
         fill={visorColor}
-        opacity="0.9"
+        opacity="0.85"
+      />
+      {/* Visor inner shadow */}
+      <ellipse
+        cx="125"
+        cy="85"
+        rx="28"
+        ry="22"
+        fill={visorColor}
+        opacity="0.3"
       />
       {/* Visor shine */}
-      <ellipse cx="128" cy="92" rx="8" ry="6" fill="white" opacity="0.4" />
+      <ellipse cx="135" cy="70" rx="10" ry="8" fill="white" opacity="0.35" />
+      <ellipse cx="140" cy="68" rx="4" ry="3" fill="white" opacity="0.5" />
     </svg>
   );
 }

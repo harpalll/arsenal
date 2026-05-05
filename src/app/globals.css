@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --space-dark: #0B0D17;
-  --space-navy: #132043;
-  --panel-beige: #D5B77C;
-  --impostor-red: #C51111;
-  --visor-cyan: #47FFFC;
-  --emergency-yellow: #F7E659;
-  --crewmate-black: #3D474E;
-  --text-primary: #F5F5F5;
-  --text-muted: #8B9BB4;
-  --panel-border: #2A3A5C;
+  --space-dark: #0F1119;
+  --space-navy: #1A1F35;
+  --panel-beige: #C4A870;
+  --impostor-red: #E84545;
+  --visor-cyan: #6EE7E7;
+  --emergency-yellow: #F0D264;
+  --crewmate-black: #2C3038;
+  --text-primary: #EAEDF3;
+  --text-muted: #7A849B;
+  --panel-border: #2E3548;
 }
 
 @theme inline {

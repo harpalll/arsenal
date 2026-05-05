@@ -10,9 +10,9 @@ type PanelProps = {
 
 const borderColors = {
   default: "border-panel-border",
-  beige: "border-panel-beige",
-  red: "border-impostor-red",
-  cyan: "border-visor-cyan",
+  beige: "border-panel-beige/60",
+  red: "border-impostor-red/50",
+  cyan: "border-visor-cyan/40",
 };
 
 export function AmongUsPanel({
@@ -23,9 +23,10 @@ export function AmongUsPanel({
   return (
     <div
       className={`
-        relative rounded-2xl border-[3px] ${borderColors[variant]}
-        bg-space-navy/80 backdrop-blur-sm
-        p-6 ${className}
+        relative rounded-2xl border-2 ${borderColors[variant]}
+        bg-space-navy/70 backdrop-blur-sm
+        p-6 transition-colors duration-200
+        ${className}
       `}
     >
       {children}
