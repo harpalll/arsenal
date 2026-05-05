@@ -113,7 +113,7 @@ export const EXPERIENCE: Experience[] = [
     period: "Dec 2025 — Jan 2026",
     description:
       "Shipped React features in production, coordinating with backend team on API contracts.",
-    color: "#6EE7E7",
+    color: "#4A9EFF",
   },
   {
     role: "Software Development Intern",
