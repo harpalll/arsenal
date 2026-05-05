@@ -33,10 +33,10 @@ export function Experience() {
             {/* Avatar */}
             <div className="flex-shrink-0">
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center"
+                className="w-12 h-14 rounded-xl flex items-center justify-center overflow-hidden"
                 style={{ backgroundColor: exp.color + "20" }}
               >
-                <CrewmateSVG size={32} color={exp.color} />
+                <CrewmateSVG size={36} color={exp.color} />
               </div>
             </div>
 
